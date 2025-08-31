@@ -1,0 +1,13 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+.navbar-brand{
+    font-size: 2.3rem;
+    color: #06A3DA !important;
+}
+.navbar ul{
+    align-items: center !important;
+}
